@@ -17,6 +17,8 @@ struct ContentView: View {
             Text(dihola())
             MiVistaChulisima()
             MiVistaChulisima22()
+            // habra que poner algo aqui
+            
             
             let x = 321
 //            #error("Aqui hay un error")
