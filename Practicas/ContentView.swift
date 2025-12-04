@@ -17,7 +17,7 @@ struct ContentView: View {
             Text(dihola())
             MiVistaChulisima()
             MiVistaChulisima22()
-            // habra que poner algo aqui
+            // Mejor pongo esto otro
             
             
             let x = 321
